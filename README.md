@@ -14,13 +14,14 @@ Projeto desenvolvido em linguagem C com o objetivo de calcular o tempo de viagem
 
 ## ▶️ Como executar o projeto
 
-### Pré-requisitos:
+### Pré-requisitos
 - Compilador C (GCC instalado)
 
-### Passos:
-git clone https://github.com/medeirosanderson/metro-Recife.git
-cd metro-Recife
-gcc main.c -o metro
+### Passos
+```bash
+git clone https://github.com/medeirosanderson/metro-recife-c.git
+cd metro-recife-c
+gcc metroRecife.c -o metro
 ./metro
 
 ## 💡 Objetivo do projeto
