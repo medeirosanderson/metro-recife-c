@@ -2,15 +2,23 @@
 
 Projeto desenvolvido em linguagem C com o objetivo de calcular o tempo de viagem entre estações do metrô do Recife.
 
+---
+
 ## 📌 Funcionalidades
+
 - Seleção de estação de origem e destino
 - Cálculo automático do tempo de trajeto
 - Validação de entradas do usuário
 - Interface via terminal
 
+---
+
 ## 🛠️ Tecnologias utilizadas
+
 - Linguagem C
 - Lógica de programação
+
+---
 
 ## ▶️ Como executar o projeto
 
@@ -18,6 +26,7 @@ Projeto desenvolvido em linguagem C com o objetivo de calcular o tempo de viagem
 - Compilador C (GCC instalado)
 
 ### Passos
+
 ```bash
 git clone https://github.com/medeirosanderson/metro-recife-c.git
 cd metro-recife-c
